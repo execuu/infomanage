@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="1470" viewBox="0 0 1960 1470">
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 400 16px Arial, sans-serif; fill: #52627a; }
+      .entity { fill: #ffffff; stroke: #244d87; stroke-width: 2; }
+      .entity-title { font: 700 18px Arial, sans-serif; fill: #172033; }
+      .attr { fill: #f7fbff; stroke: #6d85ad; stroke-width: 1.4; }
+      .attr-key { fill: #fff7ed; stroke: #a15c19; stroke-width: 1.6; }
+      .attr-text { font: 400 13px Arial, sans-serif; fill: #172033; }
+      .table { fill: #ffffff; stroke: #244d87; stroke-width: 2; }
+      .table-head { fill: #dce8ff; stroke: #244d87; stroke-width: 2; }
+      .table-title { font: 700 16px Arial, sans-serif; fill: #172033; }
+      .table-text { font: 400 14px Arial, sans-serif; fill: #172033; }
+      .constraint { font: 400 13px Arial, sans-serif; fill: #52627a; }
+      .rel { fill: #eaf1ff; stroke: #2563eb; stroke-width: 2; }
+      .rel-text { font: 700 13px Arial, sans-serif; fill: #172033; }
+      .line { stroke: #2563eb; stroke-width: 2.2; fill: none; }
+      .optional-line { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 8 7; }
+      .attr-line { stroke: #b8c6d9; stroke-width: 1; fill: none; }
+      .cardinality { font: 700 13px Arial, sans-serif; fill: #23436f; }
+      .note { font: 400 13px Arial, sans-serif; fill: #52627a; }
+    </style>
+  </defs>
+  <rect width="1960" height="1470" fill="#f8fafc"/>
+<text x="60" y="44" class="title" text-anchor="start" dominant-baseline="middle">RFID Classroom Attendance Relational Model</text>
+<text x="60" y="72" class="subtitle" text-anchor="start" dominant-baseline="middle">Generated from Django ORM local fields, foreign keys, field-level uniqueness, and unique constraints.</text>
+<rect x="60" y="100" width="560" height="339" rx="6" class="table"/>
+<rect x="60" y="100" width="560" height="44" class="table-head"/>
+<text x="76" y="122" class="table-title" text-anchor="start" dominant-baseline="middle">auth_user</text>
+<text x="78" y="166" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="78" y="189" class="table-text" text-anchor="start" dominant-baseline="middle">password</text>
+<text x="78" y="212" class="table-text" text-anchor="start" dominant-baseline="middle">last_login NULL</text>
+<text x="78" y="235" class="table-text" text-anchor="start" dominant-baseline="middle">is_superuser</text>
+<text x="78" y="258" class="table-text" text-anchor="start" dominant-baseline="middle">username UNIQUE</text>
+<text x="78" y="281" class="table-text" text-anchor="start" dominant-baseline="middle">first_name</text>
+<text x="78" y="304" class="table-text" text-anchor="start" dominant-baseline="middle">last_name</text>
+<text x="78" y="327" class="table-text" text-anchor="start" dominant-baseline="middle">email</text>
+<text x="78" y="350" class="table-text" text-anchor="start" dominant-baseline="middle">is_staff</text>
+<text x="78" y="373" class="table-text" text-anchor="start" dominant-baseline="middle">is_active</text>
+<text x="78" y="396" class="table-text" text-anchor="start" dominant-baseline="middle">date_joined</text>
+<rect x="700" y="100" width="560" height="247" rx="6" class="table"/>
+<rect x="700" y="100" width="560" height="44" class="table-head"/>
+<text x="716" y="122" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_instructorprofile</text>
+<text x="718" y="166" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="718" y="189" class="table-text" text-anchor="start" dominant-baseline="middle">user_id FK UNIQUE</text>
+<text x="718" y="212" class="table-text" text-anchor="start" dominant-baseline="middle">employee_id UNIQUE</text>
+<text x="718" y="235" class="table-text" text-anchor="start" dominant-baseline="middle">department</text>
+<text x="718" y="258" class="table-text" text-anchor="start" dominant-baseline="middle">contact_number</text>
+<text x="718" y="281" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<text x="718" y="304" class="table-text" text-anchor="start" dominant-baseline="middle">updated_at</text>
+<rect x="1340" y="100" width="560" height="247" rx="6" class="table"/>
+<rect x="1340" y="100" width="560" height="44" class="table-head"/>
+<text x="1356" y="122" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_classroom</text>
+<text x="1358" y="166" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="1358" y="189" class="table-text" text-anchor="start" dominant-baseline="middle">name UNIQUE</text>
+<text x="1358" y="212" class="table-text" text-anchor="start" dominant-baseline="middle">scanner_code UNIQUE</text>
+<text x="1358" y="235" class="table-text" text-anchor="start" dominant-baseline="middle">location</text>
+<text x="1358" y="258" class="table-text" text-anchor="start" dominant-baseline="middle">is_active</text>
+<text x="1358" y="281" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<text x="1358" y="304" class="table-text" text-anchor="start" dominant-baseline="middle">updated_at</text>
+<rect x="60" y="540" width="560" height="362" rx="6" class="table"/>
+<rect x="60" y="540" width="560" height="44" class="table-head"/>
+<text x="76" y="562" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_student</text>
+<text x="78" y="606" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="78" y="629" class="table-text" text-anchor="start" dominant-baseline="middle">student_number UNIQUE</text>
+<text x="78" y="652" class="table-text" text-anchor="start" dominant-baseline="middle">first_name</text>
+<text x="78" y="675" class="table-text" text-anchor="start" dominant-baseline="middle">middle_name</text>
+<text x="78" y="698" class="table-text" text-anchor="start" dominant-baseline="middle">last_name</text>
+<text x="78" y="721" class="table-text" text-anchor="start" dominant-baseline="middle">department</text>
+<text x="78" y="744" class="table-text" text-anchor="start" dominant-baseline="middle">year_level</text>
+<text x="78" y="767" class="table-text" text-anchor="start" dominant-baseline="middle">rfid_uid UNIQUE</text>
+<text x="78" y="790" class="table-text" text-anchor="start" dominant-baseline="middle">email</text>
+<text x="78" y="813" class="table-text" text-anchor="start" dominant-baseline="middle">contact_number</text>
+<text x="78" y="836" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<text x="78" y="859" class="table-text" text-anchor="start" dominant-baseline="middle">updated_at</text>
+<rect x="700" y="540" width="560" height="362" rx="6" class="table"/>
+<rect x="700" y="540" width="560" height="44" class="table-head"/>
+<text x="716" y="562" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_classsection</text>
+<text x="718" y="606" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="718" y="629" class="table-text" text-anchor="start" dominant-baseline="middle">instructor_id FK</text>
+<text x="718" y="652" class="table-text" text-anchor="start" dominant-baseline="middle">subject_code</text>
+<text x="718" y="675" class="table-text" text-anchor="start" dominant-baseline="middle">subject_title</text>
+<text x="718" y="698" class="table-text" text-anchor="start" dominant-baseline="middle">department</text>
+<text x="718" y="721" class="table-text" text-anchor="start" dominant-baseline="middle">year_level</text>
+<text x="718" y="744" class="table-text" text-anchor="start" dominant-baseline="middle">section_letter</text>
+<text x="718" y="767" class="table-text" text-anchor="start" dominant-baseline="middle">section_code INDEX</text>
+<text x="718" y="790" class="table-text" text-anchor="start" dominant-baseline="middle">is_active</text>
+<text x="718" y="813" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<text x="718" y="836" class="table-text" text-anchor="start" dominant-baseline="middle">updated_at</text>
+<text x="718" y="859" class="constraint" text-anchor="start" dominant-baseline="middle">UNIQUE(instructor_id, subject_code, department, year_level, section_letter)</text>
+<rect x="1340" y="540" width="560" height="224" rx="6" class="table"/>
+<rect x="1340" y="540" width="560" height="44" class="table-head"/>
+<text x="1356" y="562" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_enrollment</text>
+<text x="1358" y="606" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="1358" y="629" class="table-text" text-anchor="start" dominant-baseline="middle">class_section_id FK</text>
+<text x="1358" y="652" class="table-text" text-anchor="start" dominant-baseline="middle">student_id FK</text>
+<text x="1358" y="675" class="table-text" text-anchor="start" dominant-baseline="middle">enrolled_at</text>
+<text x="1358" y="698" class="table-text" text-anchor="start" dominant-baseline="middle">is_active</text>
+<text x="1358" y="721" class="constraint" text-anchor="start" dominant-baseline="middle">UNIQUE(class_section_id, student_id)</text>
+<rect x="60" y="1010" width="560" height="385" rx="6" class="table"/>
+<rect x="60" y="1010" width="560" height="44" class="table-head"/>
+<text x="76" y="1032" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_attendancesession</text>
+<text x="78" y="1076" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="78" y="1099" class="table-text" text-anchor="start" dominant-baseline="middle">class_section_id FK</text>
+<text x="78" y="1122" class="table-text" text-anchor="start" dominant-baseline="middle">classroom_id FK</text>
+<text x="78" y="1145" class="table-text" text-anchor="start" dominant-baseline="middle">meeting_date</text>
+<text x="78" y="1168" class="table-text" text-anchor="start" dominant-baseline="middle">starts_at</text>
+<text x="78" y="1191" class="table-text" text-anchor="start" dominant-baseline="middle">ends_at</text>
+<text x="78" y="1214" class="table-text" text-anchor="start" dominant-baseline="middle">grace_minutes</text>
+<text x="78" y="1237" class="table-text" text-anchor="start" dominant-baseline="middle">status</text>
+<text x="78" y="1260" class="table-text" text-anchor="start" dominant-baseline="middle">is_accepting_taps</text>
+<text x="78" y="1283" class="table-text" text-anchor="start" dominant-baseline="middle">notes</text>
+<text x="78" y="1306" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<text x="78" y="1329" class="table-text" text-anchor="start" dominant-baseline="middle">updated_at</text>
+<text x="78" y="1352" class="constraint" text-anchor="start" dominant-baseline="middle">UNIQUE(class_section_id, meeting_date, starts_at)</text>
+<rect x="1340" y="1010" width="560" height="316" rx="6" class="table"/>
+<rect x="1340" y="1010" width="560" height="44" class="table-head"/>
+<text x="1356" y="1032" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_scanevent</text>
+<text x="1358" y="1076" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="1358" y="1099" class="table-text" text-anchor="start" dominant-baseline="middle">uid</text>
+<text x="1358" y="1122" class="table-text" text-anchor="start" dominant-baseline="middle">scanner_code</text>
+<text x="1358" y="1145" class="table-text" text-anchor="start" dominant-baseline="middle">classroom_id FK NULL</text>
+<text x="1358" y="1168" class="table-text" text-anchor="start" dominant-baseline="middle">session_id FK NULL</text>
+<text x="1358" y="1191" class="table-text" text-anchor="start" dominant-baseline="middle">student_id FK NULL</text>
+<text x="1358" y="1214" class="table-text" text-anchor="start" dominant-baseline="middle">result</text>
+<text x="1358" y="1237" class="table-text" text-anchor="start" dominant-baseline="middle">reason</text>
+<text x="1358" y="1260" class="table-text" text-anchor="start" dominant-baseline="middle">raw_payload JSON</text>
+<text x="1358" y="1283" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<rect x="700" y="1010" width="560" height="293" rx="6" class="table"/>
+<rect x="700" y="1010" width="560" height="44" class="table-head"/>
+<text x="716" y="1032" class="table-title" text-anchor="start" dominant-baseline="middle">attendance_attendancerecord</text>
+<text x="718" y="1076" class="table-text" text-anchor="start" dominant-baseline="middle">id PK</text>
+<text x="718" y="1099" class="table-text" text-anchor="start" dominant-baseline="middle">session_id FK</text>
+<text x="718" y="1122" class="table-text" text-anchor="start" dominant-baseline="middle">student_id FK</text>
+<text x="718" y="1145" class="table-text" text-anchor="start" dominant-baseline="middle">status</text>
+<text x="718" y="1168" class="table-text" text-anchor="start" dominant-baseline="middle">tapped_at NULL</text>
+<text x="718" y="1191" class="table-text" text-anchor="start" dominant-baseline="middle">source_scan_id FK NULL</text>
+<text x="718" y="1214" class="table-text" text-anchor="start" dominant-baseline="middle">created_at</text>
+<text x="718" y="1237" class="table-text" text-anchor="start" dominant-baseline="middle">updated_at</text>
+<text x="718" y="1260" class="constraint" text-anchor="start" dominant-baseline="middle">UNIQUE(session_id, student_id)</text>
+</svg>

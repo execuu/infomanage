@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="1670" viewBox="0 0 2480 1670">
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 400 16px Arial, sans-serif; fill: #52627a; }
+      .entity { fill: #ffffff; stroke: #244d87; stroke-width: 2; }
+      .entity-title { font: 700 18px Arial, sans-serif; fill: #172033; }
+      .attr { fill: #f7fbff; stroke: #6d85ad; stroke-width: 1.4; }
+      .attr-key { fill: #fff7ed; stroke: #a15c19; stroke-width: 1.6; }
+      .attr-text { font: 400 13px Arial, sans-serif; fill: #172033; }
+      .table { fill: #ffffff; stroke: #244d87; stroke-width: 2; }
+      .table-head { fill: #dce8ff; stroke: #244d87; stroke-width: 2; }
+      .table-title { font: 700 16px Arial, sans-serif; fill: #172033; }
+      .table-text { font: 400 14px Arial, sans-serif; fill: #172033; }
+      .constraint { font: 400 13px Arial, sans-serif; fill: #52627a; }
+      .rel { fill: #eaf1ff; stroke: #2563eb; stroke-width: 2; }
+      .rel-text { font: 700 13px Arial, sans-serif; fill: #172033; }
+      .line { stroke: #2563eb; stroke-width: 2.2; fill: none; }
+      .optional-line { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 8 7; }
+      .attr-line { stroke: #b8c6d9; stroke-width: 1; fill: none; }
+      .cardinality { font: 700 13px Arial, sans-serif; fill: #23436f; }
+      .note { font: 400 13px Arial, sans-serif; fill: #52627a; }
+    </style>
+  </defs>
+  <rect width="2480" height="1670" fill="#f8fafc"/>
+<text x="70" y="45" class="title" text-anchor="start" dominant-baseline="middle">RFID Classroom Attendance ERD</text>
+<text x="70" y="75" class="subtitle" text-anchor="start" dominant-baseline="middle">Chen-style notation: rectangles are entities, diamonds are relationships, ovals are ORM attributes.</text>
+<text x="70" y="100" class="note" text-anchor="start" dominant-baseline="middle">Application schema plus auth_user; Django framework support tables are not shown.</text>
+<polyline points="300,134 590,135" class="line"/>
+<polyline points="590,135 880,134" class="line"/>
+<polyline points="880,134 650,540" class="line"/>
+<polyline points="650,540 530,674" class="line"/>
+<polyline points="530,674 1530,675" class="line"/>
+<polyline points="1530,675 1890,674" class="line"/>
+<polyline points="1460,134 1450,540" class="line"/>
+<polyline points="1450,540 1890,674" class="line"/>
+<polyline points="530,674 845,675" class="line"/>
+<polyline points="845,675 1160,674" class="line"/>
+<polyline points="2180,134 1660,535" class="line"/>
+<polyline points="1660,535 1160,674" class="line"/>
+<polyline points="1890,674 1890,1130" class="line"/>
+<polyline points="1890,1130 1890,1234" class="line"/>
+<polyline points="2180,134 2190,1070" class="line"/>
+<polyline points="2190,1070 1890,1234" class="line"/>
+<polyline points="1460,134 1130,515" class="optional-line"/>
+<polyline points="1130,515 880,1234" class="optional-line"/>
+<polyline points="1890,674 1290,1110" class="optional-line"/>
+<polyline points="1290,1110 880,1234" class="optional-line"/>
+<polyline points="2180,134 1420,1000" class="optional-line"/>
+<polyline points="1420,1000 880,1234" class="optional-line"/>
+<polyline points="880,1234 1410,1235" class="optional-line"/>
+<polyline points="1410,1235 1890,1234" class="optional-line"/>
+<rect x="70" y="110" width="460" height="48" rx="6" class="entity"/>
+<text x="300" y="134" class="entity-title" text-anchor="middle" dominant-baseline="middle">auth_user</text>
+<line x1="300" y1="158" x2="185" y2="178" class="attr-line"/>
+<ellipse cx="185.0" cy="195.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="185" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="300" y1="158" x2="415" y2="178" class="attr-line"/>
+<ellipse cx="415.0" cy="195.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">password</text>
+<line x1="300" y1="158" x2="185" y2="223" class="attr-line"/>
+<ellipse cx="185.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="185" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">last_login NULL</text>
+<line x1="300" y1="158" x2="415" y2="223" class="attr-line"/>
+<ellipse cx="415.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_superuser</text>
+<line x1="300" y1="158" x2="185" y2="268" class="attr-line"/>
+<ellipse cx="185.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="185" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">username UNIQUE</text>
+<line x1="300" y1="158" x2="415" y2="268" class="attr-line"/>
+<ellipse cx="415.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">first_name</text>
+<line x1="300" y1="158" x2="185" y2="313" class="attr-line"/>
+<ellipse cx="185.0" cy="330.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="185" y="330" class="attr-text" text-anchor="middle" dominant-baseline="middle">last_name</text>
+<line x1="300" y1="158" x2="415" y2="313" class="attr-line"/>
+<ellipse cx="415.0" cy="330.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="330" class="attr-text" text-anchor="middle" dominant-baseline="middle">email</text>
+<line x1="300" y1="158" x2="185" y2="358" class="attr-line"/>
+<ellipse cx="185.0" cy="375.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="185" y="375" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_staff</text>
+<line x1="300" y1="158" x2="415" y2="358" class="attr-line"/>
+<ellipse cx="415.0" cy="375.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="375" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_active</text>
+<line x1="300" y1="158" x2="185" y2="403" class="attr-line"/>
+<ellipse cx="185.0" cy="420.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="185" y="420" class="attr-text" text-anchor="middle" dominant-baseline="middle">date_joined</text>
+<rect x="650" y="110" width="460" height="48" rx="6" class="entity"/>
+<text x="880" y="134" class="entity-title" text-anchor="middle" dominant-baseline="middle">InstructorProfile</text>
+<line x1="880" y1="158" x2="765" y2="178" class="attr-line"/>
+<ellipse cx="765.0" cy="195.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="765" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="880" y1="158" x2="995" y2="178" class="attr-line"/>
+<ellipse cx="995.0" cy="195.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">user_id FK UNIQUE</text>
+<line x1="880" y1="158" x2="765" y2="223" class="attr-line"/>
+<ellipse cx="765.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">employee_id UNIQUE</text>
+<line x1="880" y1="158" x2="995" y2="223" class="attr-line"/>
+<ellipse cx="995.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">department</text>
+<line x1="880" y1="158" x2="765" y2="268" class="attr-line"/>
+<ellipse cx="765.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">contact_number</text>
+<line x1="880" y1="158" x2="995" y2="268" class="attr-line"/>
+<ellipse cx="995.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<line x1="880" y1="158" x2="765" y2="313" class="attr-line"/>
+<ellipse cx="765.0" cy="330.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="330" class="attr-text" text-anchor="middle" dominant-baseline="middle">updated_at</text>
+<rect x="1230" y="110" width="460" height="48" rx="6" class="entity"/>
+<text x="1460" y="134" class="entity-title" text-anchor="middle" dominant-baseline="middle">Classroom</text>
+<line x1="1460" y1="158" x2="1345" y2="178" class="attr-line"/>
+<ellipse cx="1345.0" cy="195.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="1345" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="1460" y1="158" x2="1575" y2="178" class="attr-line"/>
+<ellipse cx="1575.0" cy="195.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1575" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">name UNIQUE</text>
+<line x1="1460" y1="158" x2="1345" y2="223" class="attr-line"/>
+<ellipse cx="1345.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1345" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">scanner_code UNIQUE</text>
+<line x1="1460" y1="158" x2="1575" y2="223" class="attr-line"/>
+<ellipse cx="1575.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1575" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">location</text>
+<line x1="1460" y1="158" x2="1345" y2="268" class="attr-line"/>
+<ellipse cx="1345.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1345" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_active</text>
+<line x1="1460" y1="158" x2="1575" y2="268" class="attr-line"/>
+<ellipse cx="1575.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1575" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<line x1="1460" y1="158" x2="1345" y2="313" class="attr-line"/>
+<ellipse cx="1345.0" cy="330.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1345" y="330" class="attr-text" text-anchor="middle" dominant-baseline="middle">updated_at</text>
+<rect x="1950" y="110" width="460" height="48" rx="6" class="entity"/>
+<text x="2180" y="134" class="entity-title" text-anchor="middle" dominant-baseline="middle">Student</text>
+<line x1="2180" y1="158" x2="2065" y2="178" class="attr-line"/>
+<ellipse cx="2065.0" cy="195.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="2065" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="2180" y1="158" x2="2295" y2="178" class="attr-line"/>
+<ellipse cx="2295.0" cy="195.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2295" y="195" class="attr-text" text-anchor="middle" dominant-baseline="middle">student_number UNIQUE</text>
+<line x1="2180" y1="158" x2="2065" y2="223" class="attr-line"/>
+<ellipse cx="2065.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2065" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">first_name</text>
+<line x1="2180" y1="158" x2="2295" y2="223" class="attr-line"/>
+<ellipse cx="2295.0" cy="240.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2295" y="240" class="attr-text" text-anchor="middle" dominant-baseline="middle">middle_name</text>
+<line x1="2180" y1="158" x2="2065" y2="268" class="attr-line"/>
+<ellipse cx="2065.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2065" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">last_name</text>
+<line x1="2180" y1="158" x2="2295" y2="268" class="attr-line"/>
+<ellipse cx="2295.0" cy="285.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2295" y="285" class="attr-text" text-anchor="middle" dominant-baseline="middle">department</text>
+<line x1="2180" y1="158" x2="2065" y2="313" class="attr-line"/>
+<ellipse cx="2065.0" cy="330.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2065" y="330" class="attr-text" text-anchor="middle" dominant-baseline="middle">year_level</text>
+<line x1="2180" y1="158" x2="2295" y2="313" class="attr-line"/>
+<ellipse cx="2295.0" cy="330.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2295" y="330" class="attr-text" text-anchor="middle" dominant-baseline="middle">rfid_uid UNIQUE</text>
+<line x1="2180" y1="158" x2="2065" y2="358" class="attr-line"/>
+<ellipse cx="2065.0" cy="375.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2065" y="375" class="attr-text" text-anchor="middle" dominant-baseline="middle">email</text>
+<line x1="2180" y1="158" x2="2295" y2="358" class="attr-line"/>
+<ellipse cx="2295.0" cy="375.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2295" y="375" class="attr-text" text-anchor="middle" dominant-baseline="middle">contact_number</text>
+<line x1="2180" y1="158" x2="2065" y2="403" class="attr-line"/>
+<ellipse cx="2065.0" cy="420.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2065" y="420" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<line x1="2180" y1="158" x2="2295" y2="403" class="attr-line"/>
+<ellipse cx="2295.0" cy="420.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2295" y="420" class="attr-text" text-anchor="middle" dominant-baseline="middle">updated_at</text>
+<rect x="300" y="650" width="460" height="48" rx="6" class="entity"/>
+<text x="530" y="674" class="entity-title" text-anchor="middle" dominant-baseline="middle">ClassSection</text>
+<line x1="530" y1="698" x2="415" y2="718" class="attr-line"/>
+<ellipse cx="415.0" cy="735.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="415" y="735" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="530" y1="698" x2="645" y2="718" class="attr-line"/>
+<ellipse cx="645.0" cy="735.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="645" y="735" class="attr-text" text-anchor="middle" dominant-baseline="middle">instructor_id FK</text>
+<line x1="530" y1="698" x2="415" y2="763" class="attr-line"/>
+<ellipse cx="415.0" cy="780.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="780" class="attr-text" text-anchor="middle" dominant-baseline="middle">subject_code</text>
+<line x1="530" y1="698" x2="645" y2="763" class="attr-line"/>
+<ellipse cx="645.0" cy="780.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="645" y="780" class="attr-text" text-anchor="middle" dominant-baseline="middle">subject_title</text>
+<line x1="530" y1="698" x2="415" y2="808" class="attr-line"/>
+<ellipse cx="415.0" cy="825.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="825" class="attr-text" text-anchor="middle" dominant-baseline="middle">department</text>
+<line x1="530" y1="698" x2="645" y2="808" class="attr-line"/>
+<ellipse cx="645.0" cy="825.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="645" y="825" class="attr-text" text-anchor="middle" dominant-baseline="middle">year_level</text>
+<line x1="530" y1="698" x2="415" y2="853" class="attr-line"/>
+<ellipse cx="415.0" cy="870.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="870" class="attr-text" text-anchor="middle" dominant-baseline="middle">section_letter</text>
+<line x1="530" y1="698" x2="645" y2="853" class="attr-line"/>
+<ellipse cx="645.0" cy="870.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="645" y="870" class="attr-text" text-anchor="middle" dominant-baseline="middle">section_code INDEX</text>
+<line x1="530" y1="698" x2="415" y2="898" class="attr-line"/>
+<ellipse cx="415.0" cy="915.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="915" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_active</text>
+<line x1="530" y1="698" x2="645" y2="898" class="attr-line"/>
+<ellipse cx="645.0" cy="915.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="645" y="915" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<line x1="530" y1="698" x2="415" y2="943" class="attr-line"/>
+<ellipse cx="415.0" cy="960.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="415" y="960" class="attr-text" text-anchor="middle" dominant-baseline="middle">updated_at</text>
+<rect x="930" y="650" width="460" height="48" rx="6" class="entity"/>
+<text x="1160" y="674" class="entity-title" text-anchor="middle" dominant-baseline="middle">Enrollment</text>
+<line x1="1160" y1="698" x2="1045" y2="718" class="attr-line"/>
+<ellipse cx="1045.0" cy="735.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="1045" y="735" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="1160" y1="698" x2="1275" y2="718" class="attr-line"/>
+<ellipse cx="1275.0" cy="735.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1275" y="735" class="attr-text" text-anchor="middle" dominant-baseline="middle">class_section_id FK</text>
+<line x1="1160" y1="698" x2="1045" y2="763" class="attr-line"/>
+<ellipse cx="1045.0" cy="780.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1045" y="780" class="attr-text" text-anchor="middle" dominant-baseline="middle">student_id FK</text>
+<line x1="1160" y1="698" x2="1275" y2="763" class="attr-line"/>
+<ellipse cx="1275.0" cy="780.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1275" y="780" class="attr-text" text-anchor="middle" dominant-baseline="middle">enrolled_at</text>
+<line x1="1160" y1="698" x2="1045" y2="808" class="attr-line"/>
+<ellipse cx="1045.0" cy="825.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1045" y="825" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_active</text>
+<rect x="1660" y="650" width="460" height="48" rx="6" class="entity"/>
+<text x="1890" y="674" class="entity-title" text-anchor="middle" dominant-baseline="middle">AttendanceSession</text>
+<line x1="1890" y1="698" x2="1775" y2="718" class="attr-line"/>
+<ellipse cx="1775.0" cy="735.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="1775" y="735" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="1890" y1="698" x2="2005" y2="718" class="attr-line"/>
+<ellipse cx="2005.0" cy="735.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="735" class="attr-text" text-anchor="middle" dominant-baseline="middle">class_section_id FK</text>
+<line x1="1890" y1="698" x2="1775" y2="763" class="attr-line"/>
+<ellipse cx="1775.0" cy="780.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="780" class="attr-text" text-anchor="middle" dominant-baseline="middle">classroom_id FK</text>
+<line x1="1890" y1="698" x2="2005" y2="763" class="attr-line"/>
+<ellipse cx="2005.0" cy="780.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="780" class="attr-text" text-anchor="middle" dominant-baseline="middle">meeting_date</text>
+<line x1="1890" y1="698" x2="1775" y2="808" class="attr-line"/>
+<ellipse cx="1775.0" cy="825.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="825" class="attr-text" text-anchor="middle" dominant-baseline="middle">starts_at</text>
+<line x1="1890" y1="698" x2="2005" y2="808" class="attr-line"/>
+<ellipse cx="2005.0" cy="825.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="825" class="attr-text" text-anchor="middle" dominant-baseline="middle">ends_at</text>
+<line x1="1890" y1="698" x2="1775" y2="853" class="attr-line"/>
+<ellipse cx="1775.0" cy="870.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="870" class="attr-text" text-anchor="middle" dominant-baseline="middle">grace_minutes</text>
+<line x1="1890" y1="698" x2="2005" y2="853" class="attr-line"/>
+<ellipse cx="2005.0" cy="870.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="870" class="attr-text" text-anchor="middle" dominant-baseline="middle">status</text>
+<line x1="1890" y1="698" x2="1775" y2="898" class="attr-line"/>
+<ellipse cx="1775.0" cy="915.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="915" class="attr-text" text-anchor="middle" dominant-baseline="middle">is_accepting_taps</text>
+<line x1="1890" y1="698" x2="2005" y2="898" class="attr-line"/>
+<ellipse cx="2005.0" cy="915.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="915" class="attr-text" text-anchor="middle" dominant-baseline="middle">notes</text>
+<line x1="1890" y1="698" x2="1775" y2="943" class="attr-line"/>
+<ellipse cx="1775.0" cy="960.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="960" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<line x1="1890" y1="698" x2="2005" y2="943" class="attr-line"/>
+<ellipse cx="2005.0" cy="960.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="960" class="attr-text" text-anchor="middle" dominant-baseline="middle">updated_at</text>
+<rect x="650" y="1210" width="460" height="48" rx="6" class="entity"/>
+<text x="880" y="1234" class="entity-title" text-anchor="middle" dominant-baseline="middle">ScanEvent</text>
+<line x1="880" y1="1258" x2="765" y2="1278" class="attr-line"/>
+<ellipse cx="765.0" cy="1295.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="765" y="1295" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="880" y1="1258" x2="995" y2="1278" class="attr-line"/>
+<ellipse cx="995.0" cy="1295.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="1295" class="attr-text" text-anchor="middle" dominant-baseline="middle">uid</text>
+<line x1="880" y1="1258" x2="765" y2="1323" class="attr-line"/>
+<ellipse cx="765.0" cy="1340.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="1340" class="attr-text" text-anchor="middle" dominant-baseline="middle">scanner_code</text>
+<line x1="880" y1="1258" x2="995" y2="1323" class="attr-line"/>
+<ellipse cx="995.0" cy="1340.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="1340" class="attr-text" text-anchor="middle" dominant-baseline="middle">classroom_id FK NULL</text>
+<line x1="880" y1="1258" x2="765" y2="1368" class="attr-line"/>
+<ellipse cx="765.0" cy="1385.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="1385" class="attr-text" text-anchor="middle" dominant-baseline="middle">session_id FK NULL</text>
+<line x1="880" y1="1258" x2="995" y2="1368" class="attr-line"/>
+<ellipse cx="995.0" cy="1385.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="1385" class="attr-text" text-anchor="middle" dominant-baseline="middle">student_id FK NULL</text>
+<line x1="880" y1="1258" x2="765" y2="1413" class="attr-line"/>
+<ellipse cx="765.0" cy="1430.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="1430" class="attr-text" text-anchor="middle" dominant-baseline="middle">result</text>
+<line x1="880" y1="1258" x2="995" y2="1413" class="attr-line"/>
+<ellipse cx="995.0" cy="1430.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="1430" class="attr-text" text-anchor="middle" dominant-baseline="middle">reason</text>
+<line x1="880" y1="1258" x2="765" y2="1458" class="attr-line"/>
+<ellipse cx="765.0" cy="1475.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="765" y="1475" class="attr-text" text-anchor="middle" dominant-baseline="middle">raw_payload JSON</text>
+<line x1="880" y1="1258" x2="995" y2="1458" class="attr-line"/>
+<ellipse cx="995.0" cy="1475.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="995" y="1475" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<rect x="1660" y="1210" width="460" height="48" rx="6" class="entity"/>
+<text x="1890" y="1234" class="entity-title" text-anchor="middle" dominant-baseline="middle">AttendanceRecord</text>
+<line x1="1890" y1="1258" x2="1775" y2="1278" class="attr-line"/>
+<ellipse cx="1775.0" cy="1295.0" rx="105.0" ry="17.0" class="attr-key"/>
+<text x="1775" y="1295" class="attr-text" text-anchor="middle" dominant-baseline="middle">id PK</text>
+<line x1="1890" y1="1258" x2="2005" y2="1278" class="attr-line"/>
+<ellipse cx="2005.0" cy="1295.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="1295" class="attr-text" text-anchor="middle" dominant-baseline="middle">session_id FK</text>
+<line x1="1890" y1="1258" x2="1775" y2="1323" class="attr-line"/>
+<ellipse cx="1775.0" cy="1340.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="1340" class="attr-text" text-anchor="middle" dominant-baseline="middle">student_id FK</text>
+<line x1="1890" y1="1258" x2="2005" y2="1323" class="attr-line"/>
+<ellipse cx="2005.0" cy="1340.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="1340" class="attr-text" text-anchor="middle" dominant-baseline="middle">status</text>
+<line x1="1890" y1="1258" x2="1775" y2="1368" class="attr-line"/>
+<ellipse cx="1775.0" cy="1385.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="1385" class="attr-text" text-anchor="middle" dominant-baseline="middle">tapped_at NULL</text>
+<line x1="1890" y1="1258" x2="2005" y2="1368" class="attr-line"/>
+<ellipse cx="2005.0" cy="1385.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="1385" class="attr-text" text-anchor="middle" dominant-baseline="middle">source_scan_id FK NULL</text>
+<line x1="1890" y1="1258" x2="1775" y2="1413" class="attr-line"/>
+<ellipse cx="1775.0" cy="1430.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="1775" y="1430" class="attr-text" text-anchor="middle" dominant-baseline="middle">created_at</text>
+<line x1="1890" y1="1258" x2="2005" y2="1413" class="attr-line"/>
+<ellipse cx="2005.0" cy="1430.0" rx="105.0" ry="17.0" class="attr"/>
+<text x="2005" y="1430" class="attr-text" text-anchor="middle" dominant-baseline="middle">updated_at</text>
+<polygon points="590,106 659,135 590,164 521,135" class="rel"/>
+<text x="590" y="135" class="rel-text" text-anchor="middle" dominant-baseline="middle">HAS</text>
+<text x="445" y="124" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="735" y="124" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<polygon points="650,511 719,540 650,569 581,540" class="rel"/>
+<text x="650" y="540" class="rel-text" text-anchor="middle" dominant-baseline="middle">OWNS</text>
+<text x="765" y="327" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="590" y="597" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="1530,646 1599,675 1530,704 1461,675" class="rel"/>
+<text x="1530" y="675" class="rel-text" text-anchor="middle" dominant-baseline="middle">SCHEDULES</text>
+<text x="1030" y="664" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="1710" y="664" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="1450,511 1519,540 1450,569 1381,540" class="rel"/>
+<text x="1450" y="540" class="rel-text" text-anchor="middle" dominant-baseline="middle">HOSTS</text>
+<text x="1455" y="327" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="1670" y="597" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="845,646 914,675 845,704 776,675" class="rel"/>
+<text x="845" y="675" class="rel-text" text-anchor="middle" dominant-baseline="middle">LISTS</text>
+<text x="687" y="664" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="1002" y="664" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="1660,506 1729,535 1660,564 1591,535" class="rel"/>
+<text x="1660" y="535" class="rel-text" text-anchor="middle" dominant-baseline="middle">ENROLLS</text>
+<text x="1920" y="324" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="1410" y="594" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="1890,1101 1959,1130 1890,1159 1821,1130" class="rel"/>
+<text x="1890" y="1130" class="rel-text" text-anchor="middle" dominant-baseline="middle">SNAPSHOTS</text>
+<text x="1890" y="892" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="1890" y="1172" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="2190,1041 2259,1070 2190,1099 2121,1070" class="rel"/>
+<text x="2190" y="1070" class="rel-text" text-anchor="middle" dominant-baseline="middle">BELONGS</text>
+<text x="2185" y="592" class="cardinality" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="2040" y="1142" class="cardinality" text-anchor="middle" dominant-baseline="middle">1..N</text>
+<polygon points="1130,486 1199,515 1130,544 1061,515" class="rel"/>
+<text x="1130" y="515" class="rel-text" text-anchor="middle" dominant-baseline="middle">AUDITS</text>
+<text x="1295" y="314" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..1</text>
+<text x="1005" y="864" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..N</text>
+<polygon points="1290,1081 1359,1110 1290,1139 1221,1110" class="rel"/>
+<text x="1290" y="1110" class="rel-text" text-anchor="middle" dominant-baseline="middle">AUDITS</text>
+<text x="1590" y="882" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..1</text>
+<text x="1085" y="1162" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..N</text>
+<polygon points="1420,971 1489,1000 1420,1029 1351,1000" class="rel"/>
+<text x="1420" y="1000" class="rel-text" text-anchor="middle" dominant-baseline="middle">IDENTIFIES</text>
+<text x="1800" y="557" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..1</text>
+<text x="1150" y="1107" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..N</text>
+<polygon points="1410,1206 1479,1235 1410,1264 1341,1235" class="rel"/>
+<text x="1410" y="1235" class="rel-text" text-anchor="middle" dominant-baseline="middle">SOURCES</text>
+<text x="1145" y="1224" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..1</text>
+<text x="1650" y="1224" class="cardinality" text-anchor="middle" dominant-baseline="middle">0..N</text>
+</svg>
